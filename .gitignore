@@ -45,3 +45,5 @@ target/
 .mule/
 .DS_Store
 velocity.log
+
+befra-sys-api-salesforce-data-cloud/src/main/resources/env-properties/local-properties.yaml
