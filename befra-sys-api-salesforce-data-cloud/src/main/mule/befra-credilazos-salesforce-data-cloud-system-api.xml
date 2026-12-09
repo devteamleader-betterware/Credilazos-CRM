@@ -124,51 +124,12 @@ output application/json
         </error-handler>
     </flow>
     <flow name="post:\creditos:application\json:befra-credilazos-salesforce-data-cloud-system-api-config">
-        <ee:transform doc:name="Transform Message">
-            <ee:message>
-                <ee:set-payload><![CDATA[%dw 2.0
-output application/json
----
-{
-  correlationId: "jaosdfa90909dsfja",
-  status: "accepted",
-  acceptedCount: 2
-} as Object {encoding: "UTF-8", mediaType: "application/json"}]]></ee:set-payload>
-            </ee:message>
-        </ee:transform>
+		<flow-ref doc:name="Flow Reference" doc:id="ba86e2ec-ff29-4d66-9c51-79ba3fdd6ca7" name="post-creditos-sub-flow"/>
     </flow>
     <flow name="post:\clientes:application\json:befra-credilazos-salesforce-data-cloud-system-api-config">
-        <ee:transform doc:name="Transform Message">
-            <ee:message>
-                <ee:set-payload><![CDATA[%dw 2.0
-output application/json
----
-{
-  correlationId: "0i23nf0disdldkfjass",
-  externalId: "BF-CLI-10001",
-  status: "accepted"
-} as Object {encoding: "UTF-8", mediaType: "application/json"}]]></ee:set-payload>
-            </ee:message>
-        </ee:transform>
+		<flow-ref doc:name="Flow Reference" doc:id="161aa3bf-48ab-4b54-8181-1f50cd91767e" name="post-clientes-sub-flow"/>
     </flow>
     <flow name="post:\query:application\json:befra-credilazos-salesforce-data-cloud-system-api-config">
-        <ee:transform doc:name="Transform Message">
-            <ee:message>
-                <ee:set-payload><![CDATA[%dw 2.0
-output application/json
----
-{
-  totalSize: 1,
-  done: true,
-  records: [
-    {
-      ssot__Id__c: "dc-client-001",
-      ssot__FirstName__c: "Lucia",
-      ssot__LastName__c: "Ramirez"
-    }
-  ]
-} as Object {encoding: "UTF-8", mediaType: "application/json"}]]></ee:set-payload>
-            </ee:message>
-        </ee:transform>
+		<flow-ref doc:name="Flow Reference" doc:id="05f73f21-fbb5-4f66-a72d-77634de06949" name="post-query-sub-flow"/>
     </flow>
 </mule>

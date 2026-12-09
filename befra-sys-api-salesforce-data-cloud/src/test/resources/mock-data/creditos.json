@@ -1,0 +1,534 @@
+{
+  "data": [
+    {
+      "associate_number": "TEST-ASSOC-0001",
+      "company": "betterware",
+      "as_of": "2026-11-08T15:00:00Z",
+      "loans": [
+        {
+          "loan_number": "TEST-LOAN-0001",
+          "status": "active",
+          "product_type": "credilazo",
+          "credit_line": 15000.00,
+          "annual_rate": 0.3600,
+          "default_interest_rate": 0.0600,
+          "tax_rate": 0.1600,
+          "term": 12,
+          "remaining_term": 10,
+          "periodicity_days": 15,
+          "payment_clabe": "000000000000000000",
+          "balances": {
+            "total_credit": 8660.00,
+            "available_credit": 6340.00,
+            "principal_balance": 8660.00,
+            "interest_balance": 200.00,
+            "interest_tax_balance": 32.00,
+            "default_interest_balance": 0.00,
+            "default_interest_tax_balance": 0.00,
+            "actual_balance": 8892.00,
+            "payoff_balance": 8892.00,
+            "overdue_amount": 0.00,
+            "days_past_due": 0,
+            "next_due_date": "2026-11-15",
+            "next_due_amount": 3329.60,
+            "unapplied_balance": 0.00
+          },
+          "payments": [
+            {
+              "payment_id": "TEST-PAY-0001",
+              "amount": 1800.00,
+              "principal_amount": 1740.00,
+              "interest_amount": 51.72,
+              "interest_tax_amount": 8.28,
+              "default_interest_amount": 0.00,
+              "default_interest_tax_amount": 0.00,
+              "unapplied_amount": 0.00,
+              "paid_on": "2026-10-20",
+              "method": "transfer",
+              "source": "test",
+              "reference": "TEST-REF-0001",
+              "status": "applied"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "associate_number": "TEST-ASSOC-0002",
+      "company": "betterware",
+      "as_of": "2026-11-08T15:00:00Z",
+      "loans": [
+        {
+          "loan_number": "TEST-LOAN-0002",
+          "status": "active",
+          "product_type": "credilazo",
+          "credit_line": 12000.00,
+          "annual_rate": 0.3600,
+          "default_interest_rate": 0.0600,
+          "tax_rate": 0.1600,
+          "term": 12,
+          "remaining_term": 9,
+          "periodicity_days": 15,
+          "payment_clabe": "000000000000000000",
+          "balances": {
+            "total_credit": 7200.00,
+            "available_credit": 4800.00,
+            "principal_balance": 7200.00,
+            "interest_balance": 180.00,
+            "interest_tax_balance": 28.80,
+            "default_interest_balance": 0.00,
+            "default_interest_tax_balance": 0.00,
+            "actual_balance": 7408.80,
+            "payoff_balance": 7408.80,
+            "overdue_amount": 0.00,
+            "days_past_due": 0,
+            "next_due_date": "2026-11-15",
+            "next_due_amount": 2600.00,
+            "unapplied_balance": 0.00
+          },
+          "payments": [
+            {
+              "payment_id": "TEST-PAY-0002",
+              "amount": 1500.00,
+              "principal_amount": 1440.00,
+              "interest_amount": 51.72,
+              "interest_tax_amount": 8.28,
+              "default_interest_amount": 0.00,
+              "default_interest_tax_amount": 0.00,
+              "unapplied_amount": 0.00,
+              "paid_on": "2026-10-21",
+              "method": "transfer",
+              "source": "test",
+              "reference": "TEST-REF-0002",
+              "status": "applied"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "associate_number": "TEST-ASSOC-0003",
+      "company": "betterware",
+      "as_of": "2026-11-08T15:00:00Z",
+      "loans": [
+        {
+          "loan_number": "TEST-LOAN-0003",
+          "status": "active",
+          "product_type": "credilazo",
+          "credit_line": 18000.00,
+          "annual_rate": 0.3600,
+          "default_interest_rate": 0.0600,
+          "tax_rate": 0.1600,
+          "term": 12,
+          "remaining_term": 8,
+          "periodicity_days": 15,
+          "payment_clabe": "000000000000000000",
+          "balances": {
+            "total_credit": 10800.00,
+            "available_credit": 7200.00,
+            "principal_balance": 10800.00,
+            "interest_balance": 240.00,
+            "interest_tax_balance": 38.40,
+            "default_interest_balance": 0.00,
+            "default_interest_tax_balance": 0.00,
+            "actual_balance": 11078.40,
+            "payoff_balance": 11078.40,
+            "overdue_amount": 0.00,
+            "days_past_due": 0,
+            "next_due_date": "2026-11-15",
+            "next_due_amount": 3900.00,
+            "unapplied_balance": 0.00
+          },
+          "payments": [
+            {
+              "payment_id": "TEST-PAY-0003",
+              "amount": 2100.00,
+              "principal_amount": 2010.00,
+              "interest_amount": 77.59,
+              "interest_tax_amount": 12.41,
+              "default_interest_amount": 0.00,
+              "default_interest_tax_amount": 0.00,
+              "unapplied_amount": 0.00,
+              "paid_on": "2026-10-22",
+              "method": "transfer",
+              "source": "test",
+              "reference": "TEST-REF-0003",
+              "status": "applied"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "associate_number": "TEST-ASSOC-0004",
+      "company": "betterware",
+      "as_of": "2026-11-08T15:00:00Z",
+      "loans": [
+        {
+          "loan_number": "TEST-LOAN-0004",
+          "status": "active",
+          "product_type": "credilazo",
+          "credit_line": 10000.00,
+          "annual_rate": 0.3600,
+          "default_interest_rate": 0.0600,
+          "tax_rate": 0.1600,
+          "term": 12,
+          "remaining_term": 7,
+          "periodicity_days": 15,
+          "payment_clabe": "000000000000000000",
+          "balances": {
+            "total_credit": 6000.00,
+            "available_credit": 4000.00,
+            "principal_balance": 6000.00,
+            "interest_balance": 150.00,
+            "interest_tax_balance": 24.00,
+            "default_interest_balance": 0.00,
+            "default_interest_tax_balance": 0.00,
+            "actual_balance": 6174.00,
+            "payoff_balance": 6174.00,
+            "overdue_amount": 0.00,
+            "days_past_due": 0,
+            "next_due_date": "2026-11-15",
+            "next_due_amount": 2200.00,
+            "unapplied_balance": 0.00
+          },
+          "payments": [
+            {
+              "payment_id": "TEST-PAY-0004",
+              "amount": 1300.00,
+              "principal_amount": 1240.00,
+              "interest_amount": 51.72,
+              "interest_tax_amount": 8.28,
+              "default_interest_amount": 0.00,
+              "default_interest_tax_amount": 0.00,
+              "unapplied_amount": 0.00,
+              "paid_on": "2026-10-23",
+              "method": "transfer",
+              "source": "test",
+              "reference": "TEST-REF-0004",
+              "status": "applied"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "associate_number": "TEST-ASSOC-0005",
+      "company": "betterware",
+      "as_of": "2026-11-08T15:00:00Z",
+      "loans": [
+        {
+          "loan_number": "TEST-LOAN-0005",
+          "status": "active",
+          "product_type": "credilazo",
+          "credit_line": 16000.00,
+          "annual_rate": 0.3600,
+          "default_interest_rate": 0.0600,
+          "tax_rate": 0.1600,
+          "term": 12,
+          "remaining_term": 6,
+          "periodicity_days": 15,
+          "payment_clabe": "000000000000000000",
+          "balances": {
+            "total_credit": 9600.00,
+            "available_credit": 6400.00,
+            "principal_balance": 9600.00,
+            "interest_balance": 210.00,
+            "interest_tax_balance": 33.60,
+            "default_interest_balance": 0.00,
+            "default_interest_tax_balance": 0.00,
+            "actual_balance": 9843.60,
+            "payoff_balance": 9843.60,
+            "overdue_amount": 0.00,
+            "days_past_due": 0,
+            "next_due_date": "2026-11-15",
+            "next_due_amount": 3500.00,
+            "unapplied_balance": 0.00
+          },
+          "payments": [
+            {
+              "payment_id": "TEST-PAY-0005",
+              "amount": 1900.00,
+              "principal_amount": 1820.00,
+              "interest_amount": 68.97,
+              "interest_tax_amount": 11.03,
+              "default_interest_amount": 0.00,
+              "default_interest_tax_amount": 0.00,
+              "unapplied_amount": 0.00,
+              "paid_on": "2026-10-24",
+              "method": "transfer",
+              "source": "test",
+              "reference": "TEST-REF-0005",
+              "status": "applied"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "associate_number": "TEST-ASSOC-0006",
+      "company": "betterware",
+      "as_of": "2026-11-08T15:00:00Z",
+      "loans": [
+        {
+          "loan_number": "TEST-LOAN-0006",
+          "status": "active",
+          "product_type": "credilazo",
+          "credit_line": 14000.00,
+          "annual_rate": 0.3600,
+          "default_interest_rate": 0.0600,
+          "tax_rate": 0.1600,
+          "term": 12,
+          "remaining_term": 5,
+          "periodicity_days": 15,
+          "payment_clabe": "000000000000000000",
+          "balances": {
+            "total_credit": 8400.00,
+            "available_credit": 5600.00,
+            "principal_balance": 8400.00,
+            "interest_balance": 180.00,
+            "interest_tax_balance": 28.80,
+            "default_interest_balance": 0.00,
+            "default_interest_tax_balance": 0.00,
+            "actual_balance": 8608.80,
+            "payoff_balance": 8608.80,
+            "overdue_amount": 0.00,
+            "days_past_due": 0,
+            "next_due_date": "2026-11-15",
+            "next_due_amount": 3100.00,
+            "unapplied_balance": 0.00
+          },
+          "payments": [
+            {
+              "payment_id": "TEST-PAY-0006",
+              "amount": 1700.00,
+              "principal_amount": 1620.00,
+              "interest_amount": 68.97,
+              "interest_tax_amount": 11.03,
+              "default_interest_amount": 0.00,
+              "default_interest_tax_amount": 0.00,
+              "unapplied_amount": 0.00,
+              "paid_on": "2026-10-25",
+              "method": "transfer",
+              "source": "test",
+              "reference": "TEST-REF-0006",
+              "status": "applied"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "associate_number": "TEST-ASSOC-0007",
+      "company": "betterware",
+      "as_of": "2026-11-08T15:00:00Z",
+      "loans": [
+        {
+          "loan_number": "TEST-LOAN-0007",
+          "status": "active",
+          "product_type": "credilazo",
+          "credit_line": 20000.00,
+          "annual_rate": 0.3600,
+          "default_interest_rate": 0.0600,
+          "tax_rate": 0.1600,
+          "term": 12,
+          "remaining_term": 4,
+          "periodicity_days": 15,
+          "payment_clabe": "000000000000000000",
+          "balances": {
+            "total_credit": 12000.00,
+            "available_credit": 8000.00,
+            "principal_balance": 12000.00,
+            "interest_balance": 260.00,
+            "interest_tax_balance": 41.60,
+            "default_interest_balance": 0.00,
+            "default_interest_tax_balance": 0.00,
+            "actual_balance": 12301.60,
+            "payoff_balance": 12301.60,
+            "overdue_amount": 0.00,
+            "days_past_due": 0,
+            "next_due_date": "2026-11-15",
+            "next_due_amount": 4400.00,
+            "unapplied_balance": 0.00
+          },
+          "payments": [
+            {
+              "payment_id": "TEST-PAY-0007",
+              "amount": 2300.00,
+              "principal_amount": 2200.00,
+              "interest_amount": 86.21,
+              "interest_tax_amount": 13.79,
+              "default_interest_amount": 0.00,
+              "default_interest_tax_amount": 0.00,
+              "unapplied_amount": 0.00,
+              "paid_on": "2026-10-26",
+              "method": "transfer",
+              "source": "test",
+              "reference": "TEST-REF-0007",
+              "status": "applied"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "associate_number": "TEST-ASSOC-0008",
+      "company": "betterware",
+      "as_of": "2026-11-08T15:00:00Z",
+      "loans": [
+        {
+          "loan_number": "TEST-LOAN-0008",
+          "status": "active",
+          "product_type": "credilazo",
+          "credit_line": 11000.00,
+          "annual_rate": 0.3600,
+          "default_interest_rate": 0.0600,
+          "tax_rate": 0.1600,
+          "term": 12,
+          "remaining_term": 3,
+          "periodicity_days": 15,
+          "payment_clabe": "000000000000000000",
+          "balances": {
+            "total_credit": 6600.00,
+            "available_credit": 4400.00,
+            "principal_balance": 6600.00,
+            "interest_balance": 160.00,
+            "interest_tax_balance": 25.60,
+            "default_interest_balance": 0.00,
+            "default_interest_tax_balance": 0.00,
+            "actual_balance": 6785.60,
+            "payoff_balance": 6785.60,
+            "overdue_amount": 0.00,
+            "days_past_due": 0,
+            "next_due_date": "2026-11-15",
+            "next_due_amount": 2400.00,
+            "unapplied_balance": 0.00
+          },
+          "payments": [
+            {
+              "payment_id": "TEST-PAY-0008",
+              "amount": 1400.00,
+              "principal_amount": 1340.00,
+              "interest_amount": 51.72,
+              "interest_tax_amount": 8.28,
+              "default_interest_amount": 0.00,
+              "default_interest_tax_amount": 0.00,
+              "unapplied_amount": 0.00,
+              "paid_on": "2026-10-27",
+              "method": "transfer",
+              "source": "test",
+              "reference": "TEST-REF-0008",
+              "status": "applied"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "associate_number": "TEST-ASSOC-0009",
+      "company": "betterware",
+      "as_of": "2026-11-08T15:00:00Z",
+      "loans": [
+        {
+          "loan_number": "TEST-LOAN-0009",
+          "status": "active",
+          "product_type": "credilazo",
+          "credit_line": 17000.00,
+          "annual_rate": 0.3600,
+          "default_interest_rate": 0.0600,
+          "tax_rate": 0.1600,
+          "term": 12,
+          "remaining_term": 2,
+          "periodicity_days": 15,
+          "payment_clabe": "000000000000000000",
+          "balances": {
+            "total_credit": 10200.00,
+            "available_credit": 6800.00,
+            "principal_balance": 10200.00,
+            "interest_balance": 220.00,
+            "interest_tax_balance": 35.20,
+            "default_interest_balance": 0.00,
+            "default_interest_tax_balance": 0.00,
+            "actual_balance": 10455.20,
+            "payoff_balance": 10455.20,
+            "overdue_amount": 0.00,
+            "days_past_due": 0,
+            "next_due_date": "2026-11-15",
+            "next_due_amount": 3700.00,
+            "unapplied_balance": 0.00
+          },
+          "payments": [
+            {
+              "payment_id": "TEST-PAY-0009",
+              "amount": 2000.00,
+              "principal_amount": 1910.00,
+              "interest_amount": 77.59,
+              "interest_tax_amount": 12.41,
+              "default_interest_amount": 0.00,
+              "default_interest_tax_amount": 0.00,
+              "unapplied_amount": 0.00,
+              "paid_on": "2026-10-28",
+              "method": "transfer",
+              "source": "test",
+              "reference": "TEST-REF-0009",
+              "status": "applied"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "associate_number": "TEST-ASSOC-0010",
+      "company": "betterware",
+      "as_of": "2026-11-08T15:00:00Z",
+      "loans": [
+        {
+          "loan_number": "TEST-LOAN-0010",
+          "status": "active",
+          "product_type": "credilazo",
+          "credit_line": 13000.00,
+          "annual_rate": 0.3600,
+          "default_interest_rate": 0.0600,
+          "tax_rate": 0.1600,
+          "term": 12,
+          "remaining_term": 1,
+          "periodicity_days": 15,
+          "payment_clabe": "000000000000000000",
+          "balances": {
+            "total_credit": 7800.00,
+            "available_credit": 5200.00,
+            "principal_balance": 7800.00,
+            "interest_balance": 170.00,
+            "interest_tax_balance": 27.20,
+            "default_interest_balance": 0.00,
+            "default_interest_tax_balance": 0.00,
+            "actual_balance": 7997.20,
+            "payoff_balance": 7997.20,
+            "overdue_amount": 0.00,
+            "days_past_due": 0,
+            "next_due_date": "2026-11-15",
+            "next_due_amount": 2800.00,
+            "unapplied_balance": 0.00
+          },
+          "payments": [
+            {
+              "payment_id": "TEST-PAY-0010",
+              "amount": 1600.00,
+              "principal_amount": 1530.00,
+              "interest_amount": 60.34,
+              "interest_tax_amount": 9.66,
+              "default_interest_amount": 0.00,
+              "default_interest_tax_amount": 0.00,
+              "unapplied_amount": 0.00,
+              "paid_on": "2026-10-29",
+              "method": "transfer",
+              "source": "test",
+              "reference": "TEST-REF-0010",
+              "status": "applied"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
