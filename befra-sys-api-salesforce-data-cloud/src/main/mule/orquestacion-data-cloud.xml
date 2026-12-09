@@ -6,44 +6,26 @@
 http://www.mulesoft.org/schema/mule/sdc http://www.mulesoft.org/schema/mule/sdc/current/mule-sdc.xsd
 http://www.mulesoft.org/schema/mule/ee/core http://www.mulesoft.org/schema/mule/ee/core/current/mule-ee.xsd">
 	<sub-flow name="post-creditos-sub-flow" doc:id="562cf64f-706c-45b3-b3de-8aba4f45a8a2" >
-		<ee:transform doc:name="Prepare Data Cloud credit payload">
+		<ee:transform doc:name="Pass through credit payload">
 			<ee:message>
 				<ee:set-payload><![CDATA[%dw 2.0
 output application/json
-var records =
-	if (payload is Array)
-		payload
-	else if (payload is Object and payload.data is Array)
-		payload.data
-	else
-		[payload]
 ---
-{
-	data: records
-}]]></ee:set-payload>
+payload]]></ee:set-payload>
 			</ee:message>
 		</ee:transform>
-		<sdc:insert-objects doc:name="Streaming - Insert Objects" doc:id="fdc37b80-7751-47fe-8e92-a2d84f4f01e3" sourceNameUriParam="#[p('datacloud.creditos.sourceApiName')]" objectNameUriParam="#[p('datacloud.creditos.objectApiName')]" config-ref="Salesforce_Data_Cloud_config"/>
+		<sdc:insert-objects doc:name="Streaming - Insert Objects" doc:id="fdc37b80-7751-47fe-8e92-a2d84f4f01e3" sourceNameUriParam="#[attributes.headers.'source-api-name']" objectNameUriParam="#[attributes.headers.'object-name']" config-ref="Salesforce_Data_Cloud_config"/>
 	</sub-flow>
 	<sub-flow name="post-clientes-sub-flow" doc:id="d6312dc6-b18b-461c-b894-ad001c227be7" >
-		<ee:transform doc:name="Prepare Data Cloud client payload">
+		<ee:transform doc:name="Pass through client payload">
 			<ee:message>
 				<ee:set-payload><![CDATA[%dw 2.0
 output application/json
-var records =
-	if (payload is Array)
-		payload
-	else if (payload is Object and payload.data is Array)
-		payload.data
-	else
-		[payload]
 ---
-{
-	data: records
-}]]></ee:set-payload>
+payload]]></ee:set-payload>
 			</ee:message>
 		</ee:transform>
-		<sdc:insert-objects doc:name="Streaming - Insert Objects" doc:id="d22c19be-ecfa-4c4d-89b4-b2366c7fefe5" sourceNameUriParam="#[p('datacloud.clientes.sourceApiName')]" objectNameUriParam="#[p('datacloud.clientes.objectApiName')]" config-ref="Salesforce_Data_Cloud_config"/>
+		<sdc:insert-objects doc:name="Streaming - Insert Objects" doc:id="d22c19be-ecfa-4c4d-89b4-b2366c7fefe5" sourceNameUriParam="#[attributes.headers.'source-api-name']" objectNameUriParam="#[attributes.headers.'object-name']" config-ref="Salesforce_Data_Cloud_config"/>
 	</sub-flow>
 	<sub-flow name="post-query-sub-flow" doc:id="15ab7487-1aa3-46fd-99a0-cc4eed590e8a" >
 		<sdc:query-ansi-sql-v2 doc:name="Query v2" doc:id="f9399f11-71a1-4afc-b4f4-20e9c7dec082" config-ref="Salesforce_Data_Cloud_config"/>
