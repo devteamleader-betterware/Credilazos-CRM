@@ -4,7 +4,7 @@
 
 	<groupId>f625c915-9f21-4d47-9e32-2cf9c1052f06</groupId>
 	<artifactId>befra-sys-api-salesforce-data-cloud</artifactId>
-	<version>1.0.6</version>
+	<version>1.0.11</version>
 	<packaging>mule-application</packaging>
 
 	<name>befra-sys-api-salesforce-data-cloud</name>
@@ -30,7 +30,7 @@
 				<version>${mule.maven.plugin.version}</version>
 				<extensions>true</extensions>
 				<configuration>
-					<classifier>---- select project type ----</classifier>
+					<classifier>mule-application</classifier>
 				</configuration>
 			</plugin>
 		</plugins>

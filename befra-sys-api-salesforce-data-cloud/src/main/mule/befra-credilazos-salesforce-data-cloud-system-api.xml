@@ -124,12 +124,15 @@ output application/json
         </error-handler>
     </flow>
     <flow name="post:\creditos:application\json:befra-credilazos-salesforce-data-cloud-system-api-config">
+		<logger level="INFO" doc:name="START LOG" doc:id="1e01b1e6-23da-4699-93fd-7081eb1f4f4c" message='#[%dw 2.0&#10;output application/json&#10;---&#10;{&#10;    "request_body": payload&#10;}]'/>
 		<flow-ref doc:name="Flow Reference" doc:id="ba86e2ec-ff29-4d66-9c51-79ba3fdd6ca7" name="post-creditos-sub-flow"/>
     </flow>
     <flow name="post:\clientes:application\json:befra-credilazos-salesforce-data-cloud-system-api-config">
+		<logger level="INFO" doc:name="START LOG" doc:id="46318db9-1d4b-4fe5-abab-ea8787cdea46" message='#[%dw 2.0&#10;output application/json&#10;---&#10;{&#10;    "request_body": payload&#10;}]'/>
 		<flow-ref doc:name="Flow Reference" doc:id="161aa3bf-48ab-4b54-8181-1f50cd91767e" name="post-clientes-sub-flow"/>
     </flow>
     <flow name="post:\query:application\json:befra-credilazos-salesforce-data-cloud-system-api-config">
+		<logger level="INFO" doc:name="START LOG" doc:id="db6e069e-8928-4f56-a54b-72c80f98a34c" message='#[%dw 2.0&#10;output application/json&#10;---&#10;{&#10;    "request_body": payload&#10;}]'/>
 		<flow-ref doc:name="Flow Reference" doc:id="05f73f21-fbb5-4f66-a72d-77634de06949" name="post-query-sub-flow"/>
     </flow>
 </mule>
