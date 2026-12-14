@@ -1,0 +1,9 @@
+%dw 2.0
+
+type auto_d6312dc6_b18b_461c_b894_ad001c227be7_Output_Attributes = {|
+  statusCode: Number, 
+  headers: { _?: String }, 
+  reasonPhrase: String
+|} {"typeAlias": "HttpResponseAttributes",
+"typeId": "com.mulesoft.connectivity.salesforcecdpconnector.rest.commons.api.operation.HttpResponseAttributes"}
+

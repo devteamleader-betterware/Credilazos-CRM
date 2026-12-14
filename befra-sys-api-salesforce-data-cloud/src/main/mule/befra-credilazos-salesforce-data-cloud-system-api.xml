@@ -3,7 +3,7 @@
     <http:listener-config name="befra-credilazos-salesforce-data-cloud-system-api-httpListenerConfig">
         <http:listener-connection host="0.0.0.0" port="8081" />
     </http:listener-config>
-    <apikit:config name="befra-credilazos-salesforce-data-cloud-system-api-config" api="resource::f625c915-9f21-4d47-9e32-2cf9c1052f06:befra-credilazos-salesforce-data-cloud-system-api:1.0.0:raml:zip:befra-credilazos-salesforce-data-cloud-system-api.raml" outboundHeadersMapName="outboundHeaders" httpStatusVarName="httpStatus" />
+    <apikit:config name="befra-credilazos-salesforce-data-cloud-system-api-config" api="resource::f625c915-9f21-4d47-9e32-2cf9c1052f06:befra-credilazos-salesforce-data-cloud-system-api:1.0.1:raml:zip:befra-credilazos-salesforce-data-cloud-system-api.raml" outboundHeadersMapName="outboundHeaders" httpStatusVarName="httpStatus" />
     <flow name="befra-credilazos-salesforce-data-cloud-system-api-main">
         <http:listener config-ref="befra-credilazos-salesforce-data-cloud-system-api-httpListenerConfig" path="/api/*">
             <http:response statusCode="#[vars.httpStatus default 200]">
@@ -123,16 +123,12 @@ output application/json
             </on-error-propagate>
         </error-handler>
     </flow>
-    <flow name="post:\creditos:application\json:befra-credilazos-salesforce-data-cloud-system-api-config">
-		<logger level="INFO" doc:name="START LOG" doc:id="1e01b1e6-23da-4699-93fd-7081eb1f4f4c" message='#[%dw 2.0&#10;output application/json&#10;---&#10;{&#10;    "request_body": payload&#10;}]'/>
-		<flow-ref doc:name="Flow Reference" doc:id="ba86e2ec-ff29-4d66-9c51-79ba3fdd6ca7" name="post-creditos-sub-flow"/>
-    </flow>
-    <flow name="post:\clientes:application\json:befra-credilazos-salesforce-data-cloud-system-api-config">
-		<logger level="INFO" doc:name="START LOG" doc:id="46318db9-1d4b-4fe5-abab-ea8787cdea46" message='#[%dw 2.0&#10;output application/json&#10;---&#10;{&#10;    "request_body": payload&#10;}]'/>
-		<flow-ref doc:name="Flow Reference" doc:id="161aa3bf-48ab-4b54-8181-1f50cd91767e" name="post-clientes-sub-flow"/>
-    </flow>
     <flow name="post:\query:application\json:befra-credilazos-salesforce-data-cloud-system-api-config">
-		<logger level="INFO" doc:name="START LOG" doc:id="db6e069e-8928-4f56-a54b-72c80f98a34c" message='#[%dw 2.0&#10;output application/json&#10;---&#10;{&#10;    "request_body": payload&#10;}]'/>
-		<flow-ref doc:name="Flow Reference" doc:id="05f73f21-fbb5-4f66-a72d-77634de06949" name="post-query-sub-flow"/>
+        <logger level="INFO" doc:name="START LOG" doc:id="db6e069e-8928-4f56-a54b-72c80f98a34c" message="#[%dw 2.0&#xA;output application/json&#xA;---&#xA;{&#xA;    &quot;request_body&quot;: payload&#xA;}]" />
+        <flow-ref doc:name="Flow Reference" doc:id="05f73f21-fbb5-4f66-a72d-77634de06949" name="post-query-sub-flow" />
+    </flow>
+    <flow name="post:\objetos:application\json:befra-credilazos-salesforce-data-cloud-system-api-config">
+        <logger level="INFO" doc:name="START LOG" doc:id="3f1c583d-e7d1-48ab-be97-92b319c7effd" message='#[%dw 2.0&#10;output application/json&#10;---&#10;{&#10;    "request_body": payload&#10;}]' />
+		<flow-ref doc:name="Flow Reference" doc:id="11ac3e17-7ac2-49c6-a3d3-edbd4c114044" name="post-object-sub-flow"/>
     </flow>
 </mule>

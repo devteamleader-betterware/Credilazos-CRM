@@ -4,7 +4,7 @@
 
 	<groupId>f625c915-9f21-4d47-9e32-2cf9c1052f06</groupId>
 	<artifactId>befra-sys-api-salesforce-data-cloud</artifactId>
-	<version>1.0.11</version>
+	<version>1.0.12</version>
 	<packaging>mule-application</packaging>
 
 	<name>befra-sys-api-salesforce-data-cloud</name>
@@ -50,13 +50,6 @@
 			<classifier>mule-plugin</classifier>
 		</dependency>
 		<dependency>
-			<groupId>f625c915-9f21-4d47-9e32-2cf9c1052f06</groupId>
-			<artifactId>befra-credilazos-salesforce-data-cloud-system-api</artifactId>
-			<version>1.0.0</version>
-			<classifier>raml</classifier>
-			<type>zip</type>
-		</dependency>
-		<dependency>
 			<groupId>org.mule.modules</groupId>
 			<artifactId>mule-apikit-module</artifactId>
 			<version>1.13.3</version>
@@ -67,6 +60,13 @@
 			<artifactId>mule4-sdc-connector</artifactId>
 			<version>1.5.1</version>
 			<classifier>mule-plugin</classifier>
+		</dependency>
+		<dependency>
+			<groupId>f625c915-9f21-4d47-9e32-2cf9c1052f06</groupId>
+			<artifactId>befra-credilazos-salesforce-data-cloud-system-api</artifactId>
+			<version>1.0.1</version>
+			<classifier>raml</classifier>
+			<type>zip</type>
 		</dependency>
 	</dependencies>
 
