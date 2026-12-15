@@ -3,7 +3,7 @@
     <http:listener-config name="befra-credilazos-salesforce-data-cloud-system-api-httpListenerConfig">
         <http:listener-connection host="0.0.0.0" port="8081" />
     </http:listener-config>
-    <apikit:config name="befra-credilazos-salesforce-data-cloud-system-api-config" api="resource::f625c915-9f21-4d47-9e32-2cf9c1052f06:befra-credilazos-salesforce-data-cloud-system-api:1.0.1:raml:zip:befra-credilazos-salesforce-data-cloud-system-api.raml" outboundHeadersMapName="outboundHeaders" httpStatusVarName="httpStatus" />
+    <apikit:config name="befra-credilazos-salesforce-data-cloud-system-api-config" api="resource::f625c915-9f21-4d47-9e32-2cf9c1052f06:befra-credilazos-salesforce-data-cloud-system-api:1.0.2:raml:zip:befra-credilazos-salesforce-data-cloud-system-api.raml" outboundHeadersMapName="outboundHeaders" httpStatusVarName="httpStatus" />
     <flow name="befra-credilazos-salesforce-data-cloud-system-api-main">
         <http:listener config-ref="befra-credilazos-salesforce-data-cloud-system-api-httpListenerConfig" path="/api/*">
             <http:response statusCode="#[vars.httpStatus default 200]">
