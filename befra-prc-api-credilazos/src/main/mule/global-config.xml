@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<mule xmlns:api-gateway="http://www.mulesoft.org/schema/mule/api-gateway" xmlns="http://www.mulesoft.org/schema/mule/core"
-	xmlns:doc="http://www.mulesoft.org/schema/mule/documentation"
-	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mulesoft.org/schema/mule/core http://www.mulesoft.org/schema/mule/core/current/mule.xsd
-http://www.mulesoft.org/schema/mule/api-gateway http://www.mulesoft.org/schema/mule/api-gateway/current/mule-api-gateway.xsd">
+<mule xmlns:befra-credilazos-salesforce-data-cloud-system-api="http://www.mulesoft.org/schema/mule/befra-credilazos-salesforce-data-cloud-system-api" xmlns:api-gateway="http://www.mulesoft.org/schema/mule/api-gateway"
+	xmlns="http://www.mulesoft.org/schema/mule/core"
+	xmlns:doc="http://www.mulesoft.org/schema/mule/documentation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mulesoft.org/schema/mule/core http://www.mulesoft.org/schema/mule/core/current/mule.xsd
+http://www.mulesoft.org/schema/mule/api-gateway http://www.mulesoft.org/schema/mule/api-gateway/current/mule-api-gateway.xsd
+http://www.mulesoft.org/schema/mule/befra-credilazos-salesforce-data-cloud-system-api http://www.mulesoft.org/schema/mule/befra-credilazos-salesforce-data-cloud-system-api/current/mule-befra-credilazos-salesforce-data-cloud-system-api.xsd">
 	<api-gateway:autodiscovery apiId="${api.id}" ignoreBasePath="true" doc:name="API Autodiscovery" doc:id="aff784b0-e6e2-4f9a-906e-1dfc4fcb5a67" flowRef="befra-credilazos-process-api-main" />
+	<befra-credilazos-salesforce-data-cloud-system-api:config name="Befra_Credilazos_Salesforce_Data_Cloud_System_API_Config" doc:name="Befra Credilazos Salesforce Data Cloud System API Config" doc:id="256b3a60-235b-42c3-849a-d56c04752adb" property_host="befra-sys-api-salesforce-data-cloud-mcxxzh.5sc6y6-3.usa-e2.cloudhub.io" property_port="443" property_basePath="api" property_protocol="HTTPS" property_responseTimeout="3000" />
 </mule>
